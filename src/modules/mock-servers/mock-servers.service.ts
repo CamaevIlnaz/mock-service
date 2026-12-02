@@ -122,7 +122,7 @@ export class MockServersService {
   }
 
   private generateConnectionToken(): string {
-    return randomBytes(32).toString('hex');
+    return randomBytes(8).toString('hex');
   }
 
   private toResponse(server: MockServer): MockServerResponseDto {
